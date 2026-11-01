@@ -2,7 +2,10 @@
    Los campos que terminan en `Html` admiten etiquetas (<em>, <strong>, <br>). */
 
 export const intro = {
-  video: "/uploads/1080.mp4",
+  // 1080p para pantallas anchas, 720p (1,3 MB) para móvil. Si se cambia el vídeo, subir la versión (-v2):
+  // /uploads se cachea un año en el navegador.
+  video: "/uploads/intro-1080-v1.mp4",
+  videoMobile: "/uploads/intro-720-v1.mp4",
   soundOn: "Silenciar",
   soundOff: "Activar sonido",
   skip: "Saltar intro →",
@@ -35,7 +38,8 @@ export const comprar = {
 };
 
 export const fragmento = {
-  video: "/uploads/0906.mp4",
+  video: "/uploads/fragmento-1080-v1.mp4",
+  videoMobile: "/uploads/fragmento-720-v1.mp4",
   quote:
     "Sigo siendo aquella niña rebelde que quería volar, como un águila, hacia lo más alto del cielo y zambullirse a lo más profundo del océano, como una sirena.",
   attribution: "DE ESPÍRITU SALVAJE",
@@ -160,7 +164,8 @@ export const autora = {
 };
 
 export const libertad = {
-  video: "/uploads/video-libertad.mp4",
+  video: "/uploads/libertad-1080-v1.mp4",
+  videoMobile: "/uploads/libertad-720-v1.mp4",
   text: "Cierro los ojos y me veo corriendo por la selva, atravesando árboles, saltando troncos, corriendo deprisa. A veces soy un caballo, otras un jaguar, y también soy el proprio viento.",
   wordMs: 150,
 };

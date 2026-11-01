@@ -15,7 +15,7 @@ const gallery = { "autora-rojo-1": rojo1, "autora-rojo-2": rojo2, "autora-rojo-3
 ---
 <Section id="autora" tone="deep">
   <div slot="bleed" class="bg" aria-hidden="true">
-    <Image src={botanico} alt="" widths={[1024, 1600]} sizes="100vw" format="webp" loading="lazy" class="bg-img" />
+    <Image src={botanico} alt="" widths={[1024, 1600]} sizes="100vw" format="webp" quality={72} loading="lazy" class="bg-img" />
     <div class="bg-veil"></div>
   </div>
   <div class="block" data-reveal="block">
@@ -33,7 +33,7 @@ const gallery = { "autora-rojo-1": rojo1, "autora-rojo-2": rojo2, "autora-rojo-3
           {autora.columnLeftHtml.map((p) => <p set:html={p} />)}
         </div>
 
-        <Image src={foto} alt={autora.photoAlt} widths={[400, 800, 1000]} sizes="(max-width: 760px) 92vw, 400px" format="webp" loading="lazy" class="photo" />
+        <Image src={foto} alt={autora.photoAlt} widths={[400, 800, 1000]} sizes="(max-width: 760px) 92vw, 400px" format="webp" quality={72} loading="lazy" class="photo" />
 
         <div class="col col-2">
           {autora.columnRightBefore.map((p) => <p>{p}</p>)}
@@ -45,7 +45,7 @@ const gallery = { "autora-rojo-1": rojo1, "autora-rojo-2": rojo2, "autora-rojo-3
       <div class="gallery" data-reveal="block">
         {autora.gallery.map((g, i) => (
           <div class:list={["g-frame", { mid: i === 1 }]}>
-            <Image src={gallery[g.image as keyof typeof gallery]} alt={g.alt} widths={[360, 720]} sizes="(max-width: 760px) 92vw, 360px" format="webp" loading="lazy" class="g es-grade" />
+            <Image src={gallery[g.image as keyof typeof gallery]} alt={g.alt} widths={[360, 720]} sizes="(max-width: 760px) 92vw, 360px" format="webp" quality={72} loading="lazy" class="g es-grade" />
           </div>
         ))}
       </div>

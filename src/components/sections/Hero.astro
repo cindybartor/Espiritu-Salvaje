@@ -12,8 +12,8 @@ import logoHero from "../../assets/uploads/logo-hero-v5.png";
 import cover from "../../assets/uploads/cover-hero-v5.png";
 import posterSrc from "../../assets/uploads/hero-vines-poster.png";
 
-const poster = await getImage({ src: posterSrc, format: "webp", width: 1280 });
-const VINES = "/uploads/magnific_camera-locked-completely-_p8CjHomehw.mp4";
+const poster = await getImage({ src: posterSrc, format: "webp", width: 1280, quality: 70 });
+const VINES = "/uploads/hero-lianas-v1.mp4";
 
 const DRIPS = [
   { left: "12%", w: 2, h: 190, dur: "7s", delay: "0s" },
@@ -47,7 +47,7 @@ const BEADS = [
   <NightBackdrop />
 
   <div class="bg" aria-hidden="true">
-    <Image src={botanico} alt={hero.botanicoAlt} widths={[640, 1024, 1296]} sizes="100vw" format="webp" loading="eager" fetchpriority="low" class="botanico" />
+    <Image src={botanico} alt={hero.botanicoAlt} widths={[640, 1024, 1296]} sizes="100vw" format="webp" quality={72} loading="eager" fetchpriority="low" class="botanico" />
     <div class="veil-vignette"></div>
     <div class="veil-grad"></div>
   </div>
@@ -84,7 +84,7 @@ const BEADS = [
           <div class="logo-beads" aria-hidden="true">
             {BEADS.map((b) => <span style={`left:${b.left};top:${b.top};animation-duration:${b.dur};animation-delay:${b.delay}`}></span>)}
           </div>
-          <Image src={logoHero} alt={hero.logoAlt} widths={[380, 760, 1140]} sizes="(max-width: 760px) 90vw, 380px" format="webp" loading="eager" fetchpriority="high" class="logo" />
+          <Image src={logoHero} alt={hero.logoAlt} widths={[380, 760]} sizes="(max-width: 760px) 90vw, 380px" format="webp" quality={72} loading="eager" fetchpriority="high" class="logo" />
         </div>
 
         <h1>{hero.title}</h1>
@@ -99,7 +99,7 @@ const BEADS = [
       </div>
 
       <div class="col-cover">
-        <Image src={cover} alt={hero.coverAlt} widths={[480, 768, 1100]} sizes="(max-width: 760px) 92vw, 576px" format="webp" loading="eager" fetchpriority="high" class="cover" data-hero-cover />
+        <Image src={cover} alt={hero.coverAlt} widths={[480, 768, 1100]} sizes="(max-width: 760px) 92vw, 576px" format="webp" quality={72} loading="eager" fetchpriority="high" class="cover" data-hero-cover />
       </div>
     </div>
   </div>

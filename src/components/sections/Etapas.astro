@@ -33,7 +33,7 @@ const TILT = [
       {etapas.cards.map((c, i) => (
         <div class="row" style={`--shift:${TILT[i].shift};z-index:${3 - i}`}>
           <div class="card" data-deal-card style={`--sr:${TILT[i].sr};--rot:${TILT[i].rot};--d:${TILT[i].d}ms`}>
-            <Image src={images[c.image as keyof typeof images]} alt={c.alt} width={250} densities={[1, 2, 3]} format="webp" loading="lazy" class="card-img" />
+            <Image src={images[c.image as keyof typeof images]} alt={c.alt} width={250} densities={[1, 2, 3]} format="webp" quality={72} loading="lazy" class="card-img" />
           </div>
           <div class="text" data-deal-text style={`--dt:${TILT[i].dt}ms`}>
             <div class="label">{c.label}</div>

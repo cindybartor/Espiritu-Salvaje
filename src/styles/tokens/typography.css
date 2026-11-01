@@ -1,7 +1,7 @@
 :root{
---font-display:"Fraunces Soft","Fraunces",Georgia,serif;
+--font-display:"Fraunces Soft","Fraunces Fallback",Georgia,serif;
 --font-ornament:"Renaissance","Fraunces Soft",serif;
---font-ui:"Inter",system-ui,sans-serif;
+--font-ui:"Inter","Inter Fallback",system-ui,sans-serif;
 
 /* display / Fraunces Soft */
 --type-hero:clamp(64px,11vw,160px);

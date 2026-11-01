@@ -27,7 +27,7 @@ export function initIntro(reduce: boolean) {
     done = true;
     root.classList.add("is-fading");
     window.setTimeout(() => {
-      try { video.pause(); video.removeAttribute("src"); video.load(); } catch { /* noop */ }
+      try { video.pause(); video.querySelectorAll("source").forEach((s) => s.remove()); video.load(); } catch { /* noop */ }
       root.remove();
     }, 950);
   };

@@ -4,7 +4,7 @@ import { libertad } from "../../content/copy";
 const words = libertad.text.split(" ");
 ---
 <section id="libertad" class="libertad" data-words data-word-ms={libertad.wordMs}>
-  <video data-src={libertad.video} muted loop playsinline preload="none" aria-hidden="true" data-loop></video>
+  <video data-src={libertad.video} data-src-mobile={libertad.videoMobile} muted loop playsinline preload="none" aria-hidden="true" data-loop></video>
   <div class="v1" aria-hidden="true"></div>
   <div class="v2" aria-hidden="true"></div>
   <div class="content">

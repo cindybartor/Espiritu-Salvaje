@@ -8,7 +8,7 @@ import { navLinks, nav, AMAZON_URL } from "../../content/site";
 ---
 <nav class="es-nav" aria-label="Principal">
   <a href="/#hero" class="brand" aria-label="Inicio">
-    <Image src={logo} alt={nav.logoAlt} width={213} densities={[1, 2, 3]} format="webp" loading="eager" class="logo" />
+    <Image src={logo} alt={nav.logoAlt} width={213} densities={[1, 2, 3]} format="webp" quality={72} loading="eager" class="logo" />
   </a>
   <div class="right">
     {navLinks.map((l) => <a href={l.href} class="link">{l.label}</a>)}

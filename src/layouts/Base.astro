@@ -17,8 +17,10 @@ interface Props {
   /** ruta canónica, p. ej. "/" o "/privacidad" */
   path?: string;
   structuredData?: boolean;
+  /** true en la 404: no se indexa ni lleva canonical */
+  noindex?: boolean;
 }
-const { title = seo.title, description = seo.description, path = "/", structuredData = true } = Astro.props;
+const { title = seo.title, description = seo.description, path = "/", structuredData = true, noindex = false } = Astro.props;
 const url = `${SITE_URL}${path}`;
 
 const personJsonLd = {
@@ -83,8 +85,10 @@ const websiteJsonLd = {
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content={author.name} />
-    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
-    <link rel="canonical" href={url} />
+    {noindex
+      ? <meta name="robots" content="noindex,follow" />
+      : <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />}
+    {!noindex && <link rel="canonical" href={url} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.png" type="image/png" sizes="48x48" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -112,9 +116,9 @@ const websiteJsonLd = {
     {structuredData && <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />}
     {structuredData && <script type="application/ld+json" set:html={JSON.stringify(websiteJsonLd)} />}
     <!-- Las tres caras de Fraunces que pintan el primer viewport -->
-    <link rel="preload" href="/fonts/Fraunces144ptSoft-Light.ttf" as="font" type="font/ttf" crossorigin />
-    <link rel="preload" href="/fonts/Fraunces144ptSoft-LightItalic.ttf" as="font" type="font/ttf" crossorigin />
-    <link rel="preload" href="/fonts/Fraunces144ptSoft-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="/fonts/Fraunces144ptSoft-Light.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/Fraunces144ptSoft-LightItalic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/Fraunces144ptSoft-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <slot name="head" />
   </head>
   <body>

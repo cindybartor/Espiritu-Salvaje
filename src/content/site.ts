@@ -12,7 +12,7 @@ export const author = {
   name: "Mari Carmen Pacheco Picazo",
   fullName: "María del Carmen Pacheco Picazo",
   /* retrato usado en los datos estructurados (Person) */
-  photo: "/uploads/foto-autora-web.png",
+  photo: "/uploads/mari-carmen-pacheco-picazo.jpg",
 };
 
 export const seo = {
@@ -32,7 +32,7 @@ export const bookJsonLd = {
   "@id": `${SITE_URL}/#libro`,
   name: "Espíritu Salvaje",
   url: `${SITE_URL}/`,
-  image: `${SITE_URL}/uploads/cover-hero-v5.png`,
+  image: `${SITE_URL}/uploads/portada-espiritu-salvaje.jpg`,
   description:
     "Treinta y cinco años de cuadernos personales convertidos en un libro de poemas y reflexiones. El viaje de la niña que escribía a los diez años hasta el renacer de la mujer adulta.",
   isbn: "979-8272706386",

@@ -15,11 +15,15 @@ function nurse(v: HTMLVideoElement) {
   }
 }
 
+// En pantallas estrechas se usa la versión 720p (data-src-mobile) si existe.
+const NARROW = window.matchMedia("(max-width: 900px)");
+
 function activate(v: HTMLVideoElement) {
-  const src = v.dataset.src;
+  const src = (NARROW.matches && v.dataset.srcMobile) || v.dataset.src;
   if (src && !v.getAttribute("src")) {
     v.src = src;
     v.removeAttribute("data-src");
+    v.removeAttribute("data-src-mobile");
     v.load();
   }
   nurse(v);

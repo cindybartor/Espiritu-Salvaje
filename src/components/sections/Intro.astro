@@ -2,10 +2,19 @@
 /* Cortina de intro: vídeo a pantalla completa sobre fondo noche. La lógica (sonido,
    saltar, fin del vídeo, failsafe de 20 s, fundido de 0,9 s) está en src/scripts/intro.ts.
    Sin JavaScript no se muestra (ver global.css). */
+import { getImage } from "astro:assets";
 import { intro } from "../../content/copy";
+import posterSrc from "../../assets/uploads/intro-poster.png";
+
+// Primer fotograma: se pinta al instante mientras el vídeo empieza a llegar.
+const poster = await getImage({ src: posterSrc, format: "webp", width: 1280, quality: 70 });
 ---
+<link rel="preload" as="image" href={poster.src} fetchpriority="high" />
 <div class="es-intro" data-intro>
-  <video src={intro.video} autoplay playsinline preload="auto" aria-hidden="true"></video>
+  <video autoplay playsinline preload="auto" poster={poster.src} aria-hidden="true">
+    <source src={intro.video} type="video/mp4" media="(min-width: 901px)" />
+    <source src={intro.videoMobile} type="video/mp4" />
+  </video>
   <div class="vignette" aria-hidden="true"></div>
   <button type="button" class="btn sound" data-intro-sound aria-label={intro.soundOff}>{intro.soundOff}</button>
   <button type="button" class="btn skip" data-intro-skip>{intro.skip}</button>

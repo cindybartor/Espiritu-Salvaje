@@ -18,7 +18,7 @@ const C = '<div class="corner tl"></div><div class="corner tr"></div><div class=
   <div class="block" data-reveal="block">
     <div class="cover-col es-framed es-corners">
       <Fragment set:html={C} />
-      <Image src={cover} alt={libro.coverAlt} widths={[480, 960]} sizes="(max-width: 760px) 92vw, 480px" format="webp" loading="lazy" class="cover" />
+      <Image src={cover} alt={libro.coverAlt} widths={[480, 960]} sizes="(max-width: 760px) 92vw, 480px" format="webp" quality={72} loading="lazy" class="cover" />
     </div>
     <div class="text-col">
       <Eyebrow align="left">{libro.eyebrow}</Eyebrow>
