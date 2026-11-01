@@ -84,7 +84,7 @@ const BEADS = [
           <div class="logo-beads" aria-hidden="true">
             {BEADS.map((b) => <span style={`left:${b.left};top:${b.top};animation-duration:${b.dur};animation-delay:${b.delay}`}></span>)}
           </div>
-          <Image src={logoHero} alt={hero.logoAlt} widths={[380, 760]} sizes="(max-width: 760px) 90vw, 380px" format="webp" quality={72} loading="eager" fetchpriority="high" class="logo" />
+          <Image src={logoHero} alt={hero.logoAlt} widths={[380, 760]} sizes="(max-width: 760px) 90vw, 380px" format="webp" quality={72} loading="eager" class="logo" />
         </div>
 
         <h1>{hero.title}</h1>
@@ -99,7 +99,7 @@ const BEADS = [
       </div>
 
       <div class="col-cover">
-        <Image src={cover} alt={hero.coverAlt} widths={[480, 768, 1100]} sizes="(max-width: 760px) 92vw, 576px" format="webp" quality={72} loading="eager" fetchpriority="high" class="cover" data-hero-cover />
+        <Image src={cover} alt={hero.coverAlt} widths={[480, 768, 1100]} sizes="(max-width: 760px) 92vw, 576px" format="webp" quality={72} loading="eager" class="cover" data-hero-cover />
       </div>
     </div>
   </div>
@@ -172,7 +172,8 @@ const BEADS = [
   .col-text { position: relative; z-index: 10; flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; text-align: left; }
   .col-cover { position: relative; z-index: 10; flex: 1 1 340px; min-width: 0; display: flex; justify-content: center; }
 
-  .logo-fx { position: relative; margin: 0 0 clamp(14px, 2vw, 22px); max-width: 380px; }
+  /* width: 100% reserva el alto del logo antes de que cargue (sin ella medía 0 y el texto saltaba). */
+  .logo-fx { position: relative; width: 100%; margin: 0 0 clamp(14px, 2vw, 22px); max-width: 380px; }
   .logo-halo { position: absolute; left: 50%; top: 50%; width: 150%; height: 190%; transform: translate(-50%, -50%); pointer-events: none; z-index: 0; }
   .logo-halo > div {
     position: absolute; inset: 0;
