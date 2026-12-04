@@ -13,9 +13,10 @@ npm run build     # genera dist/
 npm run preview
 ```
 
-Cloudflare Pages: build `npm run build`, salida `dist/`, variable `NODE_VERSION=22`. El formulario lo sirve la
-Pages Function `functions/api/contacto.ts` vía Web3Forms (gratuito); único secreto: `WEB3FORMS_KEY`,
-obtenido en web3forms.com con el Gmail del libro (las entregas llegan a ese correo).
+Netlify (configurado en `netlify.toml`): build `npm run build`, salida `dist/`, `NODE_VERSION=22`.
+El formulario lo sirve la Netlify Function `netlify/functions/contacto.mts` (POST `/api/contacto`) vía
+Resend. Variables de entorno en Netlify: `RESEND_API_KEY` y `CONTACT_TO_EMAIL` (obligatorias) y
+`CONTACT_FROM_EMAIL` (opcional; por defecto `Espíritu Salvaje <web@bartor.eu>`).
 
 ## Dónde se edita cada cosa
 
@@ -32,7 +33,7 @@ obtenido en web3forms.com con el Gmail del libro (las entregas llegan a ese corr
 | Interacciones                         | `src/scripts/` (intro, reveals, words, deal, para, trail, videos) |
 | Imágenes (se optimizan a WebP)        | `src/assets/uploads/`                   |
 | Vídeos, OG y favicon                  | `public/uploads/`, `public/`            |
-| Formulario de contacto (backend)      | `functions/api/contacto.ts`             |
+| Formulario de contacto (backend)      | `netlify/functions/contacto.mts`        |
 | Fuentes Fraunces y Renaissance        | `public/fonts/`                         |
 
 Las FAQ de `copy.ts` alimentan a la vez la sección y el JSON-LD `FAQPage`.

@@ -18,13 +18,15 @@ export const author = {
 export const seo = {
   title: "Espíritu Salvaje — Poemas y reflexiones de Mari Carmen Pacheco Picazo",
   description:
-    "35 años de cuadernos personales. Poemas y reflexiones de una mujer que aprendió a renacer. Disponible en Amazon en tapa blanda y Kindle.",
+    "35 años de cuadernos personales. Poemas y reflexiones de una mujer que aprendió a renacer. En tapa dura, tapa blanda y Kindle.",
   /* imagen apaisada 1200×630 para WhatsApp, Instagram, Facebook y LinkedIn */
   ogImage: `${SITE_URL}/uploads/og-espiritu-salvaje.jpg`,
   ogImageWidth: 1200,
   ogImageHeight: 630,
   ogImageAlt: "Portada del libro Espíritu Salvaje de Mari Carmen Pacheco Picazo",
 };
+
+const ISBN_TAPA_BLANDA = "979-8272706386";
 
 export const bookJsonLd = {
   "@context": "https://schema.org",
@@ -35,8 +37,8 @@ export const bookJsonLd = {
   image: `${SITE_URL}/uploads/portada-espiritu-salvaje.jpg`,
   description:
     "Treinta y cinco años de cuadernos personales convertidos en un libro de poemas y reflexiones. El viaje de la niña que escribía a los diez años hasta el renacer de la mujer adulta.",
-  isbn: "979-8272706386",
-  bookFormat: "https://schema.org/Paperback",
+  /* ISBN de la tapa blanda: también se usa en la etiqueta <meta property="book:isbn">. */
+  isbn: ISBN_TAPA_BLANDA,
   inLanguage: "es",
   genre: ["Poesía", "Memorias"],
   keywords: "poesía, memorias, duelo, dependencia emocional, superación personal, renacer, noche oscura del alma, libro de poemas en español",
@@ -48,6 +50,29 @@ export const bookJsonLd = {
     worstRating: "1",
     reviewCount: "6",
   },
+  /* Las tres ediciones del libro. Kindle no tiene ISBN (Amazon usa ASIN). */
+  workExample: [
+    {
+      "@type": "Book",
+      name: "Espíritu Salvaje (tapa dura)",
+      bookFormat: "https://schema.org/Hardcover",
+      // TODO: añadir el ISBN de la tapa dura → isbn: "979-…"
+      inLanguage: "es",
+    },
+    {
+      "@type": "Book",
+      name: "Espíritu Salvaje (tapa blanda)",
+      bookFormat: "https://schema.org/Paperback",
+      isbn: ISBN_TAPA_BLANDA,
+      inLanguage: "es",
+    },
+    {
+      "@type": "Book",
+      name: "Espíritu Salvaje (Kindle)",
+      bookFormat: "https://schema.org/EBook",
+      inLanguage: "es",
+    },
+  ],
 };
 
 /* Con "/#…" los enlaces funcionan también desde las páginas legales. */

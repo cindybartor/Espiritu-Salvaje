@@ -1,6 +1,6 @@
 import { defineConfig } from "astro/config";
 
-// Sitio estático de una sola página. Se publica en Cloudflare Pages desde `dist/`.
+// Sitio estático de una sola página. Se publica en Netlify desde `dist/` (ver netlify.toml).
 export default defineConfig({
   site: "https://espiritusalvaje.es",
   trailingSlash: "ignore",

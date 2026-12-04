@@ -87,7 +87,7 @@ const BEADS = [
           <Image src={logoHero} alt={hero.logoAlt} widths={[380, 760]} sizes="(max-width: 760px) 90vw, 380px" format="webp" quality={72} loading="eager" class="logo" />
         </div>
 
-        <h1>{hero.title}</h1>
+        <h1><span class="sr-only">Espíritu Salvaje: </span>{hero.title}</h1>
         <p class="lede">{hero.text}</p>
 
         <Button variant="outline" arrow href={AMAZON_URL}>{hero.cta}</Button>

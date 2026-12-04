@@ -39,7 +39,7 @@ export const privacidad: LegalDoc = {
     {
       h: "Con quién se comparten",
       p: [
-        "Cloudflare, Inc., que aloja el sitio web y procesa técnicamente el envío del formulario. Web3Forms, que entrega el mensaje por correo electrónico. Google (Gmail), donde se recibe y conserva el correo. Estos proveedores actúan como encargados del tratamiento y pueden procesar datos fuera del Espacio Económico Europeo con las garantías previstas en el RGPD (cláusulas contractuales tipo o Marco de Privacidad de Datos UE-EE. UU.).",
+        "Netlify, Inc., que aloja el sitio web y procesa técnicamente el envío del formulario. Resend, Inc., que entrega el mensaje por correo electrónico. Google (Gmail), donde se recibe y conserva el correo. Estos proveedores actúan como encargados del tratamiento y pueden procesar datos fuera del Espacio Económico Europeo con las garantías previstas en el RGPD (cláusulas contractuales tipo o Marco de Privacidad de Datos UE-EE. UU.).",
         "Tus datos no se venden ni se ceden a terceros con fines comerciales. La compra del libro se realiza en Amazon, que trata tus datos conforme a su propia política de privacidad.",
       ],
     },

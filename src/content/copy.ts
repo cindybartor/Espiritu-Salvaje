@@ -166,7 +166,7 @@ export const autora = {
 export const libertad = {
   video: "/uploads/libertad-1080-v1.mp4",
   videoMobile: "/uploads/libertad-720-v1.mp4",
-  text: "Cierro los ojos y me veo corriendo por la selva, atravesando árboles, saltando troncos, corriendo deprisa. A veces soy un caballo, otras un jaguar, y también soy el proprio viento.",
+  text: "Cierro los ojos y me veo corriendo por la selva, atravesando árboles, saltando troncos, corriendo deprisa. A veces soy un caballo, otras un jaguar, y también soy el propio viento.",
   wordMs: 150,
 };
 
@@ -221,7 +221,7 @@ export const faq = {
   items: [
     {
       q: "¿Es poesía o son memorias?",
-      a: "Las dos cosas. Poesías, pensamientos y reflexiones escritos en el momento en que ocurrieron, ordenados como una vida: de la infancia a la edad adulta de 44 años, que se escribió el último texto.",
+      a: "Las dos cosas. Poesías, pensamientos y reflexiones escritos en el momento en que ocurrieron, ordenados como una vida: desde la infancia hasta los 44 años, cuando escribió el último texto.",
     },
     {
       q: "¿Hace falta leer poesía habitualmente?",
@@ -246,7 +246,7 @@ export const faq = {
   ],
 };
 
-/* Formulario de contacto (Netlify Forms). Copy propuesto por Bartor, pendiente de la autora. */
+/* Formulario de contacto (Netlify Function + Resend). Copy propuesto por Bartor, pendiente de la autora. */
 export const contacto = {
   eyebrow: "Contacto",
   titleLines: [{ text: "Escríbele a la autora." }],
