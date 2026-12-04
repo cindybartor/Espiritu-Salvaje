@@ -1,14 +1,14 @@
 /* Textos legales: política de privacidad y aviso legal (RGPD, LOPDGDD y LSSI-CE).
-   ⚠ Rellenar antes de publicar los datos entre corchetes: NIF, domicilio y correo de contacto
+   ⚠ Rellenar antes de publicar los datos entre corchetes: NIF y domicilio
    de la autora. Son obligatorios por ley (art. 10 LSSI-CE y art. 13 RGPD). */
 
 export const TITULAR = {
   nombre: "María del Carmen Pacheco Picazo",
   nif: "[NIF de la autora]",
   domicilio: "[Localidad y provincia de la autora], España",
-  correo: "[correo de contacto, p. ej. hola@espiritusalvaje.es]",
+  correo: "hola@espiritusalvaje.es",
   web: "espiritusalvaje.es",
-  actualizado: "22 de octubre de 2026",
+  actualizado: "4 de diciembre de 2026",
 };
 
 export interface LegalSection { h: string; p: string[] }
@@ -39,7 +39,7 @@ export const privacidad: LegalDoc = {
     {
       h: "Con quién se comparten",
       p: [
-        "Cloudflare, Inc., que aloja el sitio web y procesa técnicamente el envío del formulario. Resend, Inc., que entrega el mensaje por correo electrónico. Google (Gmail), donde se recibe y conserva el correo. Estos proveedores actúan como encargados del tratamiento y pueden procesar datos fuera del Espacio Económico Europeo con las garantías previstas en el RGPD (cláusulas contractuales tipo o Marco de Privacidad de Datos UE-EE. UU.).",
+        "Cloudflare, Inc., que aloja el sitio web y procesa técnicamente el envío del formulario. Resend, Inc., que entrega el mensaje por correo electrónico desde el dominio espiritusalvaje.es. Hostinger International Ltd., que presta el servicio de correo del dominio. Google (Gmail), donde se recibe y conserva el correo. Estos proveedores actúan como encargados del tratamiento y pueden procesar datos fuera del Espacio Económico Europeo con las garantías previstas en el RGPD (cláusulas contractuales tipo o Marco de Privacidad de Datos UE-EE. UU.).",
         "Tus datos no se venden ni se ceden a terceros con fines comerciales. La compra del libro se realiza en Amazon, que trata tus datos conforme a su propia política de privacidad.",
       ],
     },

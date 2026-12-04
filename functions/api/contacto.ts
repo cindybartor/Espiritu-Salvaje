@@ -7,8 +7,8 @@
  *   RESEND_API_KEY      (secreto, obligatoria) clave de API de Resend, empieza por "re_".
  *   CONTACT_TO_EMAIL    (obligatoria) correo donde se reciben los mensajes.
  *   CONTACT_FROM_EMAIL  (opcional) remitente. Tiene que ser de un dominio verificado en Resend.
- *                       Por defecto "Espíritu Salvaje <web@bartor.eu>"; cuando se verifique
- *                       espiritusalvaje.es, cambiarlo a p. ej. "Espíritu Salvaje <web@espiritusalvaje.es>".
+ *                       Por defecto "Espíritu Salvaje <web@espiritusalvaje.es>" (verificado en Resend,
+ *                       región UE; registros DNS resend._domainkey, send y rsend en Cloudflare).
  *
  * El reply-to es el email de quien escribe: al pulsar "Responder" se le contesta a esa persona.
  * La clave nunca llega al navegador. Anti-spam: campo trampa "bot-field" (oculto) y límites de tamaño.
@@ -21,7 +21,7 @@ interface Env {
   CONTACT_FROM_EMAIL?: string;
 }
 
-const DEFAULT_FROM = "Espíritu Salvaje <web@bartor.eu>";
+const DEFAULT_FROM = "Espíritu Salvaje <web@espiritusalvaje.es>";
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const json = (body: unknown, status = 200) =>
