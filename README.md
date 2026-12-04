@@ -14,8 +14,9 @@ npm run preview
 ```
 
 Cloudflare Pages: build `npm run build`, salida `dist/`, variable `NODE_VERSION=22`. El formulario lo sirve la
-Pages Function `functions/api/contacto.ts` vía Web3Forms (gratuito); único secreto: `WEB3FORMS_KEY`,
-obtenido en web3forms.com con el Gmail del libro (las entregas llegan a ese correo).
+Pages Function `functions/api/contacto.ts` vía Resend. Variables en Cloudflare (Production y Preview):
+`RESEND_API_KEY` (secreto) y `CONTACT_TO_EMAIL`, obligatorias; `CONTACT_FROM_EMAIL` opcional
+(por defecto `Espíritu Salvaje <web@bartor.eu>`, dominio verificado en Resend).
 
 ## Dónde se edita cada cosa
 

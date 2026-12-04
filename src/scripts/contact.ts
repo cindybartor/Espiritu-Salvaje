@@ -35,9 +35,17 @@ export function initContact() {
         body: new FormData(form),
         headers: { accept: "application/json" },
       });
-      const body = await res.json().catch(() => ({ ok: false }));
-      if (res.ok && body.ok) { form.reset(); showSuccess(); } else showError();
-    } catch {
+      const body = await res.json().catch(() => ({ ok: false, error: "respuesta_no_json" }));
+      if (res.ok && body.ok) { form.reset(); showSuccess(); }
+      else {
+        // Para depurar: status HTTP real y código de la función. 404/405 = la función no está
+        // desplegada; 503 not_configured = faltan variables en Cloudflare; 502 send_failed =
+        // Resend rechazó el envío (upstreamStatus trae su código).
+        console.error(`[contacto] Error al enviar: HTTP ${res.status} ${res.statusText}`, body);
+        showError();
+      }
+    } catch (e) {
+      console.error("[contacto] Error de red al enviar el formulario", e);
       showError();
     } finally {
       if (button) button.disabled = false;
