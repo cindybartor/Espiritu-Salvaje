@@ -1,0 +1,40 @@
+---
+/* Página 404. Cloudflare Pages sirve dist/404.html con estado 404 para cualquier ruta que no
+   exista (sin ella devolvía la portada con 200, contenido duplicado para Google). */
+import Base from "../layouts/Base.astro";
+import NavBar from "../components/ds/NavBar.astro";
+import SiteFooter from "../components/ds/SiteFooter.astro";
+import Section from "../components/ds/Section.astro";
+import Eyebrow from "../components/ds/Eyebrow.astro";
+import Button from "../components/ds/Button.astro";
+import { AMAZON_URL } from "../content/site";
+---
+<Base title="Página no encontrada — Espíritu Salvaje" description="Esta página no existe." path="/404" structuredData={false} noindex>
+  <NavBar />
+  <main class="nf-main">
+    <Section tone="page" maxWidth="var(--measure-prose)">
+      <div class="nf">
+        <Eyebrow>Error 404</Eyebrow>
+        <h1>Esta página no existe.</h1>
+        <p>Puede que el enlace esté mal escrito o que la página ya no esté aquí.</p>
+        <div class="actions">
+          <Button variant="outline" arrow href="/">Volver al inicio</Button>
+          <a class="amazon" href={AMAZON_URL} rel="noopener">Ver el libro en Amazon</a>
+        </div>
+      </div>
+    </Section>
+  </main>
+  <SiteFooter />
+</Base>
+
+<style>
+  .nf-main { padding-top: 72px; min-height: 70svh; }
+  .nf { display: flex; flex-direction: column; align-items: center; gap: var(--space-5); text-align: center; }
+  h1 {
+    margin: 0; font-family: var(--font-display); font-weight: 300; font-style: italic;
+    font-size: var(--type-display-2); line-height: var(--lh-display); color: var(--text-heading);
+  }
+  p { margin: 0; font-family: var(--font-ui); font-weight: 300; font-size: var(--type-body); line-height: var(--lh-body); color: var(--text-body); }
+  .actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-5); margin-top: var(--space-4); }
+  .amazon { font-family: var(--font-ui); font-size: var(--type-label); letter-spacing: var(--track-label); text-transform: uppercase; color: var(--accent-primary); }
+</style>
