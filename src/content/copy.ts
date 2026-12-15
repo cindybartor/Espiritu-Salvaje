@@ -17,8 +17,8 @@ export const hero = {
   title: "Una vida escrita en cuadernos: del amor adolescente a la libertad de renacer.",
   text: "Si alguna vez has sentido que no encajabas en este mundo, tan sensible que todo te dolía, tan enamorada que no podías pensar en nada más, con una depresión tan grande en la que sentiste la desesperación más absoluta, y pensaste que nada podía devolverte la motivación y la alegría de vivir, estas páginas son parte de ti.",
   cta: "Llévate Espíritu Salvaje",
-  formats: "Disponible en tapa dura · Tapa blanda · Kindle",
-  kindle: "Gratis en Kindle Unlimited",
+  formats: "2ª edición, con 13 textos nuevos · 26 de diciembre",
+  kindle: "Kindle ya en preventa · Tapa blanda y tapa dura el 26",
   coverAlt: "Portada del libro Espíritu Salvaje de Mari Carmen Pacheco Picazo, edición en tapa dura",
   botanicoAlt: "Selva amazónica: follaje y árbol al amanecer",
   scrollHint: "Baja para descubrir ↓",
@@ -224,12 +224,16 @@ export const faq = {
       a: "Las dos cosas. Poesías, pensamientos y reflexiones escritos en el momento en que ocurrieron, ordenados como una vida: desde la infancia hasta los 44 años, cuando escribió el último texto.",
     },
     {
+      q: "¿Qué trae la 2ª edición?",
+      a: "13 textos nuevos. Sale el 26 de diciembre en tapa blanda, tapa dura y Kindle.",
+    },
+    {
       q: "¿Hace falta leer poesía habitualmente?",
       a: "No. Está escrito en lenguaje directo, sin artificio y sin claves que haya que descifrar.",
     },
     {
       q: "¿En qué formatos está disponible?",
-      a: "En tapa blanda, tapa dura y Kindle, a través de Amazon. Y gratis para quien tenga Kindle Unlimited.",
+      a: "En tapa blanda, tapa dura y Kindle, a través de Amazon. La 2ª edición sale el 26 de diciembre; el Kindle ya está en preventa.",
     },
     {
       q: "¿Se puede leer en cualquier orden?",

@@ -7,7 +7,7 @@ import Typed from "../ds/Typed.astro";
 import LinkCta from "../ds/LinkCta.astro";
 import Flourish from "../ds/Flourish.astro";
 import { resenas } from "../../content/copy";
-import { AMAZON_URL } from "../../content/site";
+import { AMAZON_REVIEWS_URL } from "../../content/site";
 const C = '<div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>';
 const RANGES: [number, number][] = [[5, 76], [16, 88], [27, 99], [34, 99], [41, 99], [48, 99]];
 ---
@@ -29,7 +29,7 @@ const RANGES: [number, number][] = [[5, 76], [16, 88], [27, 99], [34, 99], [41, 
       ))}
     </div>
 
-    <LinkCta href={AMAZON_URL}>{resenas.cta}</LinkCta>
+    <LinkCta href={AMAZON_REVIEWS_URL}>{resenas.cta}</LinkCta>
   </div>
 </Section>
 

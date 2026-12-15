@@ -2,7 +2,11 @@
    Todo el copy de las secciones vive en src/content/copy.ts. */
 
 export const SITE_URL = "https://espiritusalvaje.es";
-export const AMAZON_URL = "https://amzn.eu/d/0dynUTLq";
+/* 2ª edición: hasta el 26/12 los botones de compra llevan a la preventa del Kindle.
+   El 26/12 cambiar a la página de la tapa blanda (B0HVPHM6J2) o a la que quede con todos los formatos. */
+export const AMAZON_URL = "https://www.amazon.es/dp/B0HVP83SJN";
+/* Las reseñas siguen en la 1ª edición hasta que Amazon vincule las dos ediciones. */
+export const AMAZON_REVIEWS_URL = "https://amzn.eu/d/0dynUTLq";
 export const INSTAGRAM_URL = "https://www.instagram.com/libroespiritusalvaje/";
 export const FACEBOOK_URL = "https://www.facebook.com/IndiaSalvaje/";
 export const YOUTUBE_URL = "https://www.youtube.com/@IndiaSelva";
