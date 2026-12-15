@@ -1,0 +1,68 @@
+---
+/* /links: la página del enlace de la bio de Instagram (tipo linktree). Tres enlaces y nada más.
+   noindex: es una página de paso y no debe competir con la portada en Google. */
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import Monogram from "../components/ds/Monogram.astro";
+import { AMAZON_URL } from "../content/site";
+import logo from "../assets/uploads/logo-hero-v5.png";
+import cover from "../assets/uploads/cover-hero-v5.png";
+
+const links = [
+  { label: "Preventa 2ª edición", note: "Kindle en Amazon · sale el 26 de diciembre", href: AMAZON_URL, main: true },
+  { label: "Web del libro", note: "espiritusalvaje.es", href: "/" },
+  { label: "Contacto", note: "Escríbele a la autora", href: "/#contacto" },
+];
+---
+<Base title="Enlaces — Espíritu Salvaje" description="Preventa de la 2ª edición, web del libro y contacto con la autora." path="/links" structuredData={false} noindex>
+  <main class="lk">
+    <div class="glow" aria-hidden="true"></div>
+    <Monogram size="min(520px, 120vw)" opacity={0.05} class="mono" />
+    <div class="inner">
+      <Image src={logo} alt="Espíritu Salvaje" widths={[320, 640]} sizes="200px" format="webp" quality={75} loading="eager" class="logo" />
+      <p class="author">Mari Carmen Pacheco Picazo</p>
+      <Image src={cover} alt="Portada de Espíritu Salvaje, 2ª edición" widths={[360, 720]} sizes="120px" format="webp" quality={75} loading="eager" class="cover" />
+      <nav class="list" aria-label="Enlaces">
+        {links.map((l) => (
+          <a class:list={["item", { main: l.main }]} href={l.href} rel={l.href.startsWith("http") ? "noopener" : undefined}>
+            <span class="label">{l.label}</span>
+            <span class="note">{l.note}</span>
+          </a>
+        ))}
+      </nav>
+    </div>
+  </main>
+</Base>
+
+<style>
+  .lk {
+    position: relative; overflow: hidden; min-height: 100svh;
+    display: flex; justify-content: center;
+    background: linear-gradient(180deg, var(--bg-night) 0%, var(--bg-deep) 55%, var(--bg-page) 100%);
+    padding: clamp(28px, 5vh, 56px) 20px 48px;
+  }
+  .glow {
+    position: absolute; left: 50%; top: 28%; width: 620px; height: 620px; transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(225,197,135,.14) 0%, transparent 65%); pointer-events: none;
+  }
+  .lk :global(.mono) { position: absolute; left: 50%; bottom: -12%; transform: translateX(-50%); }
+  .inner { position: relative; width: 100%; max-width: 420px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .inner :global(.logo) { width: 180px; height: auto; }
+  .author {
+    margin: -6px 0 6px; font-family: var(--font-ui); font-size: var(--type-label); letter-spacing: var(--track-label);
+    text-transform: uppercase; color: var(--text-muted);
+  }
+  .inner :global(.cover) { width: 104px; height: auto; filter: drop-shadow(0 14px 22px rgba(0,0,0,.6)); }
+  .list { width: 100%; display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
+  .item {
+    display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 20px;
+    border: 1px solid var(--accent-primary); text-decoration: none; text-align: center;
+    color: var(--accent-primary); background: rgba(6,16,3,.55);
+    transition: background var(--dur-mid) var(--ease), color var(--dur-mid) var(--ease), transform var(--dur-mid) var(--ease);
+  }
+  .item:hover, .item:focus-visible { background: var(--accent-primary); color: var(--text-on-gold); transform: translateY(-2px); }
+  .item.main { background: var(--accent-primary); color: var(--text-on-gold); }
+  .item.main:hover, .item.main:focus-visible { background: transparent; color: var(--accent-primary); }
+  .label { font-family: var(--font-ui); font-weight: 500; font-size: 14px; letter-spacing: .28em; text-transform: uppercase; }
+  .note { font-family: var(--font-display); font-style: italic; font-size: 15px; opacity: .85; }
+</style>
