@@ -1,0 +1,19 @@
+/* Fraunces 144pt Soft (display) y Renaissance (ornamento) se sirven desde /public/fonts en WOFF2,
+   recortadas a latín (ASCII, Latin-1, Latin Extended-A, puntuación, €, flechas). Los TTF originales
+   siguen en /public/fonts por si hay que volver a generarlas.
+   Inter (UI) llega por @fontsource/inter, importado en src/layouts/Base.astro. */
+@font-face{font-family:"Fraunces Soft";src:url("/fonts/Fraunces144ptSoft-Light.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces Soft";src:url("/fonts/Fraunces144ptSoft-LightItalic.woff2") format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Fraunces Soft";src:url("/fonts/Fraunces144ptSoft-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces Soft";src:url("/fonts/Fraunces144ptSoft-Italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Fraunces Soft";src:url("/fonts/Fraunces144ptSoft-SemiBold.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces Soft";src:url("/fonts/Fraunces144ptSoft-SemiBoldItalic.woff2") format("woff2");font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:"Fraunces Soft";src:url("/fonts/Fraunces144ptSoft-Bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces Soft";src:url("/fonts/Fraunces144ptSoft-BoldItalic.woff2") format("woff2");font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:"Renaissance";src:url("/fonts/Renaissance.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+
+/* Fuentes de reserva con las métricas de Fraunces e Inter: mientras llegan las de verdad, el texto
+   ocupa casi el mismo espacio y la página no salta al cambiar (CLS). */
+@font-face{font-family:"Fraunces Fallback";src:local("Georgia"),local("Times New Roman"),local("Noto Serif");font-style:normal;size-adjust:82%;ascent-override:119%;descent-override:31%;line-gap-override:0%}
+@font-face{font-family:"Fraunces Fallback";src:local("Georgia Italic"),local("Georgia-Italic"),local("Times New Roman Italic"),local("Noto Serif Italic");font-style:italic;size-adjust:74%;ascent-override:132%;descent-override:34.5%;line-gap-override:0%}
+@font-face{font-family:"Inter Fallback";src:local("Arial"),local("Helvetica"),local("Roboto");size-adjust:105.5%;ascent-override:91.8%;descent-override:22.9%;line-gap-override:0%}
